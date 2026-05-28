@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Fénix</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" href="logoooooo.png" type="image/x-icon">
+
+   <style>
+        * {
+            box-sizing: border-box;
+         } 
+        body {
+            background-image: url('chebka.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            background-size: cover;
+            overflow-y: auto;}
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            margin-top: 20px;
+        }
+        .logo-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin-right: 10px;
+        
+        }
+        .logo-text {
+            color: #890509;
+            font-size: 55px;
+            font-weight: bold;
+            font-family: Arial;
+            margin: 0;
+           
+        }
+        .we{font-size: 70px;}
+        h1 {
+            font-family:'Times New Roman';
+            font-size: 50px;
+            padding-left: 20px;
+            margin-top: 9%;
+            letter-spacing: 2px;
+        }
+        span { color: green; }
+        .pal { color: red; }
+       
+    
+        .btn-login {
+        
+            width: 240px;
+            height: 40px;
+            background: #810408;
+            border: none;
+            margin-top: 30px;
+            font-size: 18px;
+            border-radius: 10px;
+            text-decoration: white;
+            cursor: pointer;
+            color: #fff;
+            transition: 0.4s ease;
+        }
+        .btn-login:hover {
+            background-color: green;
+            color: #810408;
+        }
+        .social-icons a {
+            color: #fff;
+            font-size: 32px;
+            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+        .social-icons a:hover {
+            color: #810408;
+        }
+        
+        .ABS{color: white;}
+        #card{
+            background-color: rgba(0, 0, 0, 0.732);
+        }
+        .navbar {
+            background:rgb(0, 0, 0)
+        }
+
+        .navbar .nav-link {
+            font-family: 'Roboto', sans-serif; 
+            color: #ffffff; 
+            font-size: 20px;
+            letter-spacing: 0.5px; 
+            transition: all 0.3s ease-in-out; 
+        }
+
+        .navbar .nav-link:hover {
+            color: #c40505; 
+            text-decoration: underline;
+        }
+
+     
+        .navbar .nav-link.active {
+            color: #016515; 
+            font-weight: bold;
+        }
+
+        .navbar .navbar-brand {
+            font-family: 'Playfair Display', serif; 
+            font-size: 32px;
+            color: #ffffff; 
+            font-weight: 600;
+        }
+
+        .navbar .navbar-brand:hover {
+            color: #ffcc00; 
+        }
+
+        .navbar-toggler {
+            border: none;
+        }
+        .logo-imgnav {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+          margin-right: 20px;
+        }
+
+    </style>
+</head>
+<body>
+
+    
+    <nav class="navbar navbar-expand-lg ">
+        <div class="container-fluid">
+            <img src="logo.jpg" alt="Fénix Logo" class="logo-imgnav">
+            <a class="navbar-brand" href="#">Fénix tunisie</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="page1.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="page3.html">Pins</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="page2.html">Gifts</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="page4.html">Palestine product</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="page0.html">login</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="container">
+        <div class="logo-container">
+            <img src="logo.jpg" alt="Fénix Logo" class="logo-img">
+            <h1 class="logo-text">Fénix</h1>
+        </div>
+    </div>
+
+    
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-lg-7 text-start">
+                <h1 class="we">We Stand <br><span>With</span> <span class="pal">Palestine</span></h1>
+                 <p>نحن بحاجة فلسطين اكثر مما هي بحاجتنا .. <br> :غرسها جذور من الجنة .. اضعفها  
+                    <br> (قَالَ رَبِّ بِمَا أَنْعَمْتَ عَلَيَّ فَلَنْ أَكُونَ ظَهِيرًا لِّلْمُجْرِمِينَ) القصص - الآية 17<br>
+                    أينما نكون تكون فلســ🔻ـطين</p>
+            </div>
+
+
+            <div class="col-lg-4">
+                <div class="card  text-white p-4" id="card">
+                    <h2 class="text-center mb-4">Login Here</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" class="form-control  border-secondary" placeholder="Enter your email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="password" class="form-label">Password</label>
+                            <input type="password" id="password" class="form-control border-secondary" placeholder="Enter your password" required>
+                        </div>
+                        <button type="submit" class="btn btn-login w-100"><a class="ABS" href="page1.html" target="_blank">Login</a></button>
+                    </form>
+                    <p class="text-center mt-4">تابعنا هنا</p>
+                    <div class="text-center social-icons">
+                        <a href="https://www.facebook.com/fenixtn" target="_blank"><ion-icon name="logo-facebook"></ion-icon></a>
+                        <a href="https://www.instagram.com/fenix.tunisie" target="_blank"><ion-icon name="logo-instagram"></ion-icon></a>
+                        <a href="mailto:fenixtunisie1219@gmail.com"><ion-icon name="mail"></ion-icon></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+</body>
+</html>
